@@ -1,9 +1,9 @@
 Linkstone aims to support plugins that depend on internal implementation classes of CraftBukkit. These classes are in the package `net.minecraft.server` and `org.bukkit.craftbukkit`, often referred as `NMS` and `OBC`.
 To achieve this goal, linkstone provides code that has the exact same names as NMS and OBC but calls Glowstone implementations instead.
 
-Writing those classes is simplified by multiple annotations. The most important ones are `@LClassfile`, `@LMethod` and `@LField`. Packages, Classes, Methods and Fields that exist in NMS/OBC code must be annotated with those. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
+Writing those classes is simplified by multiple annotations. The most important ones are `@LClassfile`, `@LMethod` and `@LField`. Classes, Methods and Fields that exist in NMS/OBC code must be annotated with those. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
 
-We'll use the `@LMethod` annotation as a showcase. The principals below do also apply to `@LClassfile` and `@LField`. `@LPackage` is also very similar.
+We'll use the `@LMethod` annotation as a showcase. The principals below do also apply to `@LClassfile` and `@LField`.
 
 ```Java
 import static net.glowstone.linkstone.annotations.Version.*;
@@ -38,7 +38,7 @@ public int getViewDistance() {
 }
 ```
 
-# Multiple Versions, multiple behaviors?
+# Multiple versions, multiple behaviors?
 The behavior of a method might change between multiple CraftBukkit versions.
 
 Let's say we got a method that calculates the distance between two entitys. In CraftBukkit 1.11 it might have returned the distance while it returns the squared distance in CraftBukkit 1.12.
@@ -55,11 +55,11 @@ public int getDistance(Entity that) {
     return Math.sqrt(xdiff * xdiff + ydiff * ydiff + zdiff * zdiff);
 }
 
-// This method exists only for Craftbukkit 1.12 and returns the squared distance.
-// If we would also call it "getDistance" we would have gotten a compilation error so we had to rename it.
+// This method exists for Craftbukkit 1.12 and returns the squared distance.
+// If we do also call it "getDistance" we will get a compilation error so we had to rename it.
 // To fix that, we assign the correct name in the annotation.
 @LMethod(version = V_12_R1, name = "getDistance")
-public int getDistance2(Entity that) {
+public int getDistance_v12(Entity that) {
     int xdiff = this.x - that.x;
     int ydiff = this.y - that.y;
     int zdiff = this.z - that.z;
