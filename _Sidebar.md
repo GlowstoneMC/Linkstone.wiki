@@ -1,4 +1,5 @@
 - [Home](https://github.com/GlowstoneMC/Linkstone/wiki/Home)
   - [Working with Fields](https://github.com/GlowstoneMC/Linkstone/wiki/Working-with-Fields)
   - [Delegate annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Delegate-and-Overrides-annotation)
+  - [Box annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Box-annotation)
   - [Package annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Package-annotation)
