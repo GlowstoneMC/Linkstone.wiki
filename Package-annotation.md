@@ -14,11 +14,12 @@ package foo.bar;
 import static net.glowstone.linkstone.annotations.Version.*;
 import net.glowstone.linkstone.annotations.*;
 ```
-
-One additional advice: You can use dots in the name.
-
-The example package could be renamed to `foo.fizz.buzz` as follows:
+## Using dots in package names
+Here we've got the package `net.minecraft.server`.  
+For version 1.11 it should be called `net.minecraft.server.v1_11_R1`.  
+For version 1.12 it will be called `net.minecraft.server.v1_12_R1`.
 ``` Java
-@LPackage(version = V1_12_R1, name = "fizz.buzz")
-package foo.bar;
+@LPackage(version = V1_11_R1, name = "server.v1_11_R1")
+@LPackage(version = V1_12_R1, name = "server.v1_12_R1")
+package net.minecraft.server;
 ```
