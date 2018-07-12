@@ -1,7 +1,9 @@
 Fields can be annotated with a `@LDelegate` annotation. It takes interface classes as parameter.
 
-The class that contains the field will implement all those interfaces by delegating all methods to the annotated field.  
+The class that contains the field will implement all those interfaces by delegating all methods to the annotated field.
 The field must therefore be of a type that implements all those interfaces.
+
+Interfaces extended by delegated interface will also get delegated.
 
 ## Example
 ``` Java
