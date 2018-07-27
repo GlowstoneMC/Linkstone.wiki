@@ -66,3 +66,29 @@ public int getDistance_v12(Entity that) {
     return xdiff * xdiff + ydiff * ydiff + zdiff * zdiff;
 }
 ```
+
+# Overriding annotated methods
+What if we override an annotated method? Therefore we got the `@LOverride` method.
+The compiler ensures that the overridden method has a `@LMethod` annotation and applies it to the overriding method.
+
+Here's an example where the `@LMethod` annotation will also be applied to the overriding method.
+Both methods are present in version 1.12 and will be renamed to "z".
+
+``` java
+public class EntityHuman {
+    @LMethod(version = V1_12_R1, name = "z")
+    public void isCreative() {
+        return false;
+    }
+}
+```
+``` java
+public class EntityPlayer extends EntityHuman {
+    private GlowEntity glow;
+
+    @LOverride
+    public boolean isCreative() {
+        return glow.isCreative();
+    }
+}
+```
