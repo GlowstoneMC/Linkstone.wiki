@@ -53,9 +53,9 @@ public class ButtonBox implements Button {
 }
 ```
 
-# Overrides Annotation
+# Implements Annotation
 The `@LDelegate` annotation delegates all methods in the interfaces, but what if you want a custom implementation for one one of those?  
-Just create the method you want to implement and annotate it with a `@LOverrides` annotation!
+Just create the method you want to implement and annotate it with a `@LImplements` annotation!
 
 Here's an example:
 ``` Java
@@ -67,7 +67,7 @@ public class ButtonBox {
         this.button = button;
     }
 
-    @LOverrides
+    @LImplements
     public Color getColor() {
         return Color.RED;
     }
