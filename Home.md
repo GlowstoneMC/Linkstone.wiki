@@ -1,9 +1,9 @@
 Linkstone aims to support plugins that depend on internal implementation classes of CraftBukkit. These classes are in the package `net.minecraft.server` and `org.bukkit.craftbukkit`, often referred as `NMS` and `OBC`.
 To achieve this goal, linkstone provides code that has the exact same names as NMS and OBC but calls Glowstone implementations instead.
 
-Writing those classes is simplified by multiple annotations. The most important ones are `@LClassfile`, `@LMethod` and `@LField`. Classes, Methods and Fields that exist in NMS/OBC code must be annotated with those. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
+Writing those classes is simplified by multiple annotations. The most important ones are `@LClassfile`, `@LMethod`, `@LConstructor` and `@LField`. Classes, methods, constructors and fields that exist in NMS/OBC code must be annotated with those. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
 
-We'll use the `@LMethod` annotation as a showcase. The principals below do also apply to `@LClassfile` and `@LField`.
+We'll use the `@LMethod` annotation as a showcase. The principals below do also apply to `@LClassfile`, `@LConstructor` and `@LField`.
 
 ```Java
 import static net.glowstone.linkstone.annotations.Version.*;
