@@ -72,7 +72,7 @@ Here's an example where the `@LMethod` annotation will also be applied to the ov
 Both methods are present in version 1.12 and will be renamed to "z".
 
 ``` java
-public class EntityHuman {
+public class EntityHuman extends EntityLiving {
     @LMethod(version = V1_12_R1, name = "z")
     public void isCreative() {
         return false;
@@ -81,7 +81,7 @@ public class EntityHuman {
 ```
 ``` java
 public class EntityPlayer extends EntityHuman {
-    private GlowEntity glow;
+    private GlowPlayer glow;
 
     @LOverride
     public boolean isCreative() {
