@@ -36,7 +36,7 @@ This annotation generates a getter and setter that accesses your field.
 
 Here's an example:
 ``` Java
-@Generate
+@LGenerate
 @LField(version = { V1_11_R1, V1_12_R1 })
 public int age;
 ```
