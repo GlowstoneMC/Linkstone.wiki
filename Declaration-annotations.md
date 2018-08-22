@@ -1,6 +1,6 @@
-Writing linkstone classes is simplified by multiple annotations. They are attached to every (package), class, field, constructor and method that is also present in NMS/OBC classes. They are called [`@LPackage`](https://github.com/GlowstoneMC/Linkstone/wiki/Package-annotation), `@LClassfile`, `@LMethod`, `@LConstructor` and [`@LField`](https://github.com/GlowstoneMC/Linkstone/wiki/Working-with-Fields) respectivly. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
+Writing linkstone classes is supported by multiple annotations. They are attached to every (package), class, field, enum constant, constructor and method that is also present in NMS/OBC classes. They are called [`@LPackage`](https://github.com/GlowstoneMC/Linkstone/wiki/Package-annotation), `@LClassfile`, [`@LField`](https://github.com/GlowstoneMC/Linkstone/wiki/Working-with-Fields), [`@LEnum`](https://github.com/GlowstoneMC/Linkstone/wiki/Annotating-Enums), `@LConstructor` and `@LMethod` respectivly. If you use one of those annotations, you'll have to define the CraftBukkit version that you targeted while writing the code.
 
-We'll use the `@LMethod` annotation as a showcase for the declaration annotations. The principals shown below do also apply to `@LClassfile`, `@LConstructor` and `@LField`.
+We'll use the `@LMethod` annotation as a showcase for the declaration annotations. The principals shown below do also apply to `@LClassfile`, `@LConstructor`, `@LEnum` and `@LField`.
 
 ```Java
 import static net.glowstone.linkstone.annotations.Version.*;
