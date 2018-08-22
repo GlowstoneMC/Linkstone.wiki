@@ -6,7 +6,6 @@ Linkstone consists of a maven plugin that processes your annotations and a runti
 | @LClassfile |       X      |         |
 | @LMethod    |       X      |         |
 | @LField     |       X      |    X    |
-| @LGenerate  |       X      |         |
 | @LBox       |       X      |    X    |
 | @LDelegate  |       X      |         |
 
@@ -16,9 +15,9 @@ The maven plugin lints wrong annotation usages and modifies the bytecode of your
 The plugin targets one CraftBukkit version. Classes, Methods and Fields are filtered. Only those containing the targeted version in their annotation are left in the classfile. If their annotation contains a name attribute, they will be renamed in that step.  
 Everything that is not annotated is considered to be a utility for the CraftBukkit implementations and will not get filtered.
 
-The Field getter and setter that match the targeted version are selected and renamed to `$linkstone$getter$<fieldname>` or `$linkstone$setter$<fieldname>` respectively.
+The Field getter and setter that match the targeted version are selected and renamed to `$linkstone$getter$<fieldname>` or `$linkstone$setter$<fieldname>` respectively. If an annotated field has no `@LRedirect` annotation, a getter and setter that accesses/sets the field value will be generated. Therefore any annotated field will have getters and setters.
 
-The Maven plugin also generates code for the `@LGenerate` and `@LDelegate` annotation.
+The Maven plugin also generates code for the `@LDelegate` annotation.
 
 # The Runtime
 Before Glowstone starts to load plugins, all plugin jars will get scanned. The runtime searches for `@LField` annotated fields and classes with `@LBox` annotations and provides a custom plugin loader that transform every plugin class before it gets loaded.
