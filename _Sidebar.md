@@ -2,8 +2,9 @@
 - [Setup](https://github.com/GlowstoneMC/Linkstone/wiki/Setup)
 - Annotation Tutorial:
   - [Declaration Annotations](https://github.com/GlowstoneMC/Linkstone/wiki/Declaration-annotations)
-  - [Redirect Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Redirect-annotation)
+  - [Annotating Enums](https://github.com/GlowstoneMC/Linkstone/wiki/Annotating-Enums)
   - [Package Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Package-annotation)
+  - [Redirect Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Redirect-annotation)
   - [Delegate Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Delegate-and-Implements-annotation)
   - [Box Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Box-annotation)
 - [The Magic Behind](https://github.com/GlowstoneMC/Linkstone/wiki/The-Magic-Behind)
