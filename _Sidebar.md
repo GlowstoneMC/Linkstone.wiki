@@ -1,4 +1,6 @@
 - [Home](https://github.com/GlowstoneMC/Linkstone/wiki/Home)
+- [Setup](https://github.com/GlowstoneMC/Linkstone/wiki/Setup)
+- Annotation Tutorial:
   - [Declaration Annotations](https://github.com/GlowstoneMC/Linkstone/wiki/Declaration-annotations)
   - [Working With Fields](https://github.com/GlowstoneMC/Linkstone/wiki/Working-with-Fields)
   - [Package Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Package-annotation)
