@@ -9,7 +9,7 @@ To achieve this goal, linkstone provides code that has the exact same names as N
   - [[Annotating Enums]]
   - [[Package Annotation]]
   - [[Redirect Annotation]]
-  - [[Delegate Annotation]]
+  - [Delegate Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Delegate-and-Implements-annotation)
   - [[Box Annotation]]
 - [[Structure Explanation]]
 - [[The Magic Behind]]
