@@ -5,7 +5,7 @@
   - [[Annotating Enums]]
   - [[Package Annotation]]
   - [[Redirect Annotation]]
-  - [[Delegate Annotation]]
+  - [Delegate Annotation](https://github.com/GlowstoneMC/Linkstone/wiki/Delegate-and-Implements-annotation)
   - [[Box Annotation]]
 - [[Structure Explanation]]
 - [[The Magic Behind]]
